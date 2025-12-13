@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --theme-clr: aqua;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 200px auto;
+    grid-template-rows: 50px auto 50px;
+    grid-template-areas: 'head head' 'side main' 'footer footer';
+}
+
+header {
+    /* border: 1px solid; */
+    background-color: #343a40;
+    grid-area: head;
+    color: white;
+
+
+
+}
+
+aside {
+    /* border: 1px solid; */
+    grid-area: side;
+
+    background: #343a40;
+    color: white;
+}
+
+main {
+    /* border: 1px solid; */
+
+    background-color: #454d55;
+    color: white;
+    grid-area: main;
+    overflow: auto;
+    padding: 1%;
+    text-align: justify;
+}
+
+footer {
+    /* border: 1px solid; */
+    grid-area: footer;
+    background-color: #343a40;
+}
+
+footer p {
+    text-align: center;
+    font-size: 17px;
+    padding: 1% 0;
+    color: white;
+}
+
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 20px;
+
+
+}
+
+nav ul li {
+    padding: 10% 0;
+    list-style: none;
+
+
+}
+
+
+
+nav a {
+    text-decoration: none;
+    color: black;
+    color: #a9a9a9;
+
+
+}
+
+.icon {
+    display: flex;
+    justify-content: space-between;
+
+
+}
+
+
+.name {
+    align-self: center;
+    padding-left: 2%;
+}
+
+
+
+header .header-icon {
+    border-radius: 25px;
+    position: relative;
+
+
+}
+
+header .header-icon i {
+    font-size: 17px;
+    font-weight: normal;
+    position: absolute;
+    right: 4%;
+
+    top: 27%;
+}
+
+
+header .media {
+    font-size: 18px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+
+
+.profile {
+    /* border: 2px solid; */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+    padding: 6px;
+}
+
+.container {
+    /* border: 2px solid red; */
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.box {
+    width: 300px;
+    /* height: 170px; */
+
+    color: white;
+    border-radius: 5px;
+}
+
+.box .box-count {
+    height: 120px;
+    display: flex;
+}
+
+.box .box-count .left,
+.box .box-count .right {
+    width: 200px;
+    text-align: center;
+
+}
+
+.box .box-count .left h1 {
+    margin: 20px 0;
+    padding: 0 20px;
+}
+
+.box .box-count .left p {
+    font-size: 20px;
+    margin: 20px 0;
+
+}
+
+.box .box-count .right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.box .box-count .right .fa {
+    font-size: 4rem;
+}
+
+.box .box-foot {
+    background: #1591a5;
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 5px;
+
+}
+
+.box1 {
+    background: #17a2b8;
+}
+
+.box2 .box-foot {
+  
+     background-color: #c6303e;
+}
+
+.box2 {
+   
+     background-color: #dc3545;
+}
+
+.box3 {
+ 
+     background-color: #28a745;
+}
+
+.box3 .box-foot {
+  
+      background-color: #24963e;
+}
+
+.box4 {
+   
+      background-color: #ffc107;
+}
+
+.box4 .box-foot {
+    
+    background-color: #e5ad06;
+}
+
+#bar-check {
+    display: none;
+}
+
+.ss {
+    display: none;
+}
+
+main h1 {
+    text-align: center;
+    padding-bottom: 2%;
+
+}
+
+
+@media screen and (max-width:768px) {
+
+
+    body {
+        /* height: 100vh; */
+        display: grid;
+        grid-template-columns: auto;
+        grid-template-rows: 50px auto 50px;
+        grid-template-areas:
+            'head head'
+            'main main'
+            'footer footer';
+    }
+
+
+    aside {
+        /* border: 1px solid; */
+        grid-area: side;
+       
+        background: #343a40;
+     
+        position: absolute;
+        width: 200px;
+        height: calc(100% - 130px);
+        margin-top: 50px;
+        transition: 1s;
+        left: -200px;
+    }
+
+    .name {
+        align-self: center;
+        position: relative;
+        width: 140px;
+    }
+
+
+    .ss {
+        position: absolute;
+        left: 130px;
+        top: 17px;
+        display: block !important;
+    }
+
+    #bar-check:checked~aside {
+        left: 0;
+    }
+   
+}
